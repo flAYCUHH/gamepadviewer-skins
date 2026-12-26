@@ -1,0 +1,4 @@
+/* Black + White — GamePad Viewer edit CSS */
+.edit {
+  filter: grayscale(1) brightness(0.72) contrast(1.35);
+}

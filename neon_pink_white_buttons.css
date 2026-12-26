@@ -1,0 +1,7 @@
+/* Neon Pink + White Buttons — GamePad Viewer edit CSS */
+.edit {
+  filter: hue-rotate(300deg) saturate(2.4) contrast(1.08);
+}
+.ds4.white .face {
+  filter: brightness(0) invert(1);
+}

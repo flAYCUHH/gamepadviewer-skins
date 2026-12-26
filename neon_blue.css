@@ -1,0 +1,4 @@
+/* Neon Blue — GamePad Viewer edit CSS */
+.edit {
+  filter: hue-rotate(190deg) saturate(2.8) contrast(1.12);
+}
